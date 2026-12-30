@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hi,%20I'm%20灯塔的星星&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=车辆工程%20×%20AI%20×%20爱折腾&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://github.com/xing58947-lgtm">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF79C6&center=true&vCenter=true&width=520&lines=求知若渴的动手版✨;看完还要装上、改掉、跑起来验证;车辆工程大一，正在把想法做成小工具" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF79C6&center=true&vCenter=true&width=520&lines=%E6%B1%82%E7%9F%A5%E8%8B%A5%E6%B8%B4%E7%9A%84%E5%8A%A8%E6%89%8B%E7%89%88%E2%9C%A8;%E7%9C%8B%E5%AE%8C%E8%BF%98%E8%A6%81%E8%A3%85%E4%B8%8A%E3%80%81%E6%94%B9%E6%8E%89%E3%80%81%E8%B7%91%E8%B5%B7%E6%9D%A5%E9%AA%8C%E8%AF%81;%E8%BD%A6%E8%BE%86%E5%B7%A5%E7%A8%8B%E5%A4%A7%E4%B8%80%EF%BC%8C%E6%AD%A3%E5%9C%A8%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E6%88%90%E5%B0%8F%E5%B7%A5%E5%85%B7" alt="Typing SVG" />
 </a>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=xing58947-lgtm&color=ff79c6&style=flat-square&label=访客)
@@ -24,10 +24,10 @@
 <div align="center">
 
 <a href="https://github.com/xing58947-lgtm/CleanDesk">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=xing58947-lgtm&repo=CleanDesk&theme=tokyonight&hide_border=true" alt="CleanDesk" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=xing58947-lgtm&repo=CleanDesk&theme=tokyonight&hide_border=true" alt="CleanDesk" />
 </a>
 <a href="https://github.com/xing58947-lgtm/ContextLite">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=xing58947-lgtm&repo=ContextLite&theme=tokyonight&hide_border=true" alt="ContextLite" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=xing58947-lgtm&repo=ContextLite&theme=tokyonight&hide_border=true" alt="ContextLite" />
 </a>
 
 </div>
@@ -52,8 +52,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=xing58947-lgtm&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xing58947-lgtm&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=xing58947-lgtm&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=xing58947-lgtm&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=xing58947-lgtm&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
